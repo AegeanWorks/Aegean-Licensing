@@ -8,6 +8,8 @@
 
 **Status: The Aegean License 1.1, Game License 1.1, Science License 1.1 and Commercial License 1.0 are the operative texts. Legal review is recommended before relying on either in a dispute.**
 
+> **Archived**: Licensing is vendored into AIKit itself: the Aegean License family ships as licenses/ with aegean_licensing/ verification, described by AIKit commit d80d2e2. The archived repository remains the canonical certificate registry (issued.json, terms.json). (archived 2026-11-17). This project is read-only; its GitHub repository is archived.
+
 A central home for the licensing terms, license-version history, commercial licensing process, certificate tooling, and backward-compatibility policy for projects published under the Aegean brand.
 
 ---

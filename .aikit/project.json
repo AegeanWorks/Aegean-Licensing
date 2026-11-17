@@ -51,5 +51,11 @@
     "source-available",
     "aegean-license",
     "commercial-license"
-  ]
+  ],
+  "archived": true,
+  "archived_at": "2026-11-17",
+  "archive_reason": "Licensing is vendored into AIKit itself: the Aegean License family ships as licenses/ with aegean_licensing/ verification, described by AIKit commit d80d2e2. The archived repository remains the canonical certificate registry (issued.json, terms.json).",
+  "archive_repo": "AegeanWorks/Aegean-Licensing",
+  "archive_description": "[ARCHIVED] Aegean Licensing is integrated into AegeanWorks/AIKit. The Aegean License family (AL, AGL and ASL 1.1), the commercial program and certificate verification now ship as aegean_licensing/ plus licenses/ and COMMERCIAL.md.",
+  "archive_origin": "projects/aegean-licensing"
 }
