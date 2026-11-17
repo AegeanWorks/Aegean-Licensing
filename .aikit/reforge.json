@@ -165,7 +165,7 @@
             "LICENSE",
             "README.md"
           ],
-          "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-9-53f05bee72b9.md",
+          "packet": ".aikit/reforge.reviews/stage-9-53f05bee72b9.md",
           "redacted": 0,
           "reason": "the answer held no findings",
           "findings": []
@@ -206,7 +206,7 @@
               ".aikit/project.json",
               "README.md"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-1-43b92f3f3306.md",
+            "packet": ".aikit/reforge.reviews/stage-1-43b92f3f3306.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "method": "host",
@@ -265,7 +265,7 @@
               ".aikit/media.json",
               "README.md"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-2-58f8a29b7e7b.md",
+            "packet": ".aikit/reforge.reviews/stage-2-58f8a29b7e7b.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "method": "host",
@@ -353,7 +353,7 @@
               "tests/test_verification_spec.py",
               "tests/test_verifier.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-3-ac383343ea51.md",
+            "packet": ".aikit/reforge.reviews/stage-3-ac383343ea51.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "method": "host",
@@ -440,7 +440,7 @@
               "tests/test_cli.py",
               "tests/test_verifier.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-4-2ef8c32cf5a9.md",
+            "packet": ".aikit/reforge.reviews/stage-4-2ef8c32cf5a9.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "method": "host",
@@ -567,7 +567,7 @@
               "tests/test_verification_spec.py",
               "tests/test_verifier.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-5-265c955dbe19.md",
+            "packet": ".aikit/reforge.reviews/stage-5-265c955dbe19.md",
             "redacted": 0,
             "reason": "",
             "findings": [
@@ -704,7 +704,7 @@
               "policies/SPDX-REUSE-POLICY.md",
               "policies/SUPPORT-POLICY.md"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-6-95d05a2401d4.md",
+            "packet": ".aikit/reforge.reviews/stage-6-95d05a2401d4.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "method": "host",
@@ -909,7 +909,7 @@
               "tests/test_verifier.py",
               "tests/test_workflow_assets.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-7-5452efbcfecb.md",
+            "packet": ".aikit/reforge.reviews/stage-7-5452efbcfecb.md",
             "redacted": 0,
             "reason": "",
             "findings": [
@@ -1098,7 +1098,7 @@
               "tests/test_templates.py",
               "tests/test_verifier.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-8-4db64e94a2ab.md",
+            "packet": ".aikit/reforge.reviews/stage-8-4db64e94a2ab.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -1216,7 +1216,7 @@
               "LICENSE",
               "README.md"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-9-53f05bee72b9.md",
+            "packet": ".aikit/reforge.reviews/stage-9-53f05bee72b9.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -1311,7 +1311,7 @@
             "tests/test_metadata.py",
             "tests/test_workflow_assets.py"
           ],
-          "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-run-2-1-c226e1fac012.md",
+          "packet": ".aikit/reforge.reviews/stage-run-2-1-c226e1fac012.md",
           "redacted": 0,
           "reason": "the answer held no findings",
           "findings": []
@@ -1384,7 +1384,7 @@
               "tests/test_metadata.py",
               "tests/test_workflow_assets.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-run-2-1-c226e1fac012.md",
+            "packet": ".aikit/reforge.reviews/stage-run-2-1-c226e1fac012.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -1438,7 +1438,7 @@
             "tests/test_bounded_json.py",
             "tests/test_metadata.py"
           ],
-          "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-run-3-1-a64d2515f18f.md",
+          "packet": ".aikit/reforge.reviews/stage-run-3-1-a64d2515f18f.md",
           "redacted": 0,
           "reason": "the answer held no findings",
           "findings": []
@@ -1477,7 +1477,7 @@
               "tests/test_bounded_json.py",
               "tests/test_metadata.py"
             ],
-            "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-run-3-1-a64d2515f18f.md",
+            "packet": ".aikit/reforge.reviews/stage-run-3-1-a64d2515f18f.md",
             "redacted": 0,
             "reason": "the answer held no findings",
             "findings": []
@@ -1644,7 +1644,7 @@
         "LICENSE",
         "README.md"
       ],
-      "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-9-53f05bee72b9.md",
+      "packet": ".aikit/reforge.reviews/stage-9-53f05bee72b9.md",
       "redacted": 0,
       "reason": "the answer held no findings",
       "findings": []
@@ -1685,7 +1685,7 @@
           ".aikit/project.json",
           "README.md"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-1-43b92f3f3306.md",
+        "packet": ".aikit/reforge.reviews/stage-1-43b92f3f3306.md",
         "redacted": 0,
         "reason": "the answer held no findings",
         "method": "host",
@@ -1744,7 +1744,7 @@
           ".aikit/media.json",
           "README.md"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-2-58f8a29b7e7b.md",
+        "packet": ".aikit/reforge.reviews/stage-2-58f8a29b7e7b.md",
         "redacted": 0,
         "reason": "the answer held no findings",
         "method": "host",
@@ -1832,7 +1832,7 @@
           "tests/test_verification_spec.py",
           "tests/test_verifier.py"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-3-ac383343ea51.md",
+        "packet": ".aikit/reforge.reviews/stage-3-ac383343ea51.md",
         "redacted": 0,
         "reason": "the answer held no findings",
         "method": "host",
@@ -1919,7 +1919,7 @@
           "tests/test_cli.py",
           "tests/test_verifier.py"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-4-2ef8c32cf5a9.md",
+        "packet": ".aikit/reforge.reviews/stage-4-2ef8c32cf5a9.md",
         "redacted": 0,
         "reason": "the answer held no findings",
         "method": "host",
@@ -2046,7 +2046,7 @@
           "tests/test_verification_spec.py",
           "tests/test_verifier.py"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-5-265c955dbe19.md",
+        "packet": ".aikit/reforge.reviews/stage-5-265c955dbe19.md",
         "redacted": 0,
         "reason": "",
         "findings": [
@@ -2183,7 +2183,7 @@
           "policies/SPDX-REUSE-POLICY.md",
           "policies/SUPPORT-POLICY.md"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-6-95d05a2401d4.md",
+        "packet": ".aikit/reforge.reviews/stage-6-95d05a2401d4.md",
         "redacted": 0,
         "reason": "the answer held no findings",
         "method": "host",
@@ -2388,7 +2388,7 @@
           "tests/test_verifier.py",
           "tests/test_workflow_assets.py"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-7-5452efbcfecb.md",
+        "packet": ".aikit/reforge.reviews/stage-7-5452efbcfecb.md",
         "redacted": 0,
         "reason": "",
         "findings": [
@@ -2577,7 +2577,7 @@
           "tests/test_templates.py",
           "tests/test_verifier.py"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-8-4db64e94a2ab.md",
+        "packet": ".aikit/reforge.reviews/stage-8-4db64e94a2ab.md",
         "redacted": 0,
         "reason": "the answer held no findings",
         "findings": []
@@ -2695,7 +2695,7 @@
           "LICENSE",
           "README.md"
         ],
-        "packet": "C:\\Users\\Yunus-Emre\\Desktop\\portable_agent_kit\\projects\\aegean-licensing\\.aikit\\reforge.reviews\\stage-9-53f05bee72b9.md",
+        "packet": ".aikit/reforge.reviews/stage-9-53f05bee72b9.md",
         "redacted": 0,
         "reason": "the answer held no findings",
         "findings": []
