@@ -150,6 +150,7 @@ directory outside the checkout.
 ```text
 aegean-licensing/
 ├── .gitignore                <- transient AIKit state and issued certificates excluded
+├── .gitattributes            <- LF line endings on every platform, so an archived clone reads the same
 ├── .github/
 │   ├── workflows/
 │   │   ├── ci.yml            <- Tests on 3.10-3.13 and wheel-content verification
